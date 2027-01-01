@@ -52,9 +52,9 @@ dev-flake8 = [
   "pydoclint == 0.12.1",
   "pydocstyle == 6.3.0",
 ]
-dev-formatting = ["black == 26.10.1", "isort == 9.0.2"]
+dev-formatting = ["black == 26.12.0", "isort == 9.0.2"]
 dev-mkdocs = [
-  "black == 26.10.1",
+  "black == 26.12.0",
   "griffe-warnings-deprecated == 1.1.2",
   "Markdown==3.11.5",
   "mike == 2.2.0",
@@ -67,19 +67,19 @@ dev-mkdocs = [
   "frequenz-repo-config[lib] == 0.19.0",
 ]
 dev-mypy = [
-  "mypy == 2.4.1",
+  "mypy == 2.5.0",
   "types-Markdown == 3.11.5.20261229",
-  "types-protobuf == 7.35.1.20261122",
+  "types-protobuf == 7.37.0.20261227",
   # For checking the noxfile, docs/ script, and tests
   "frequenz-client-reporting[dev-mkdocs,dev-noxfile,dev-pytest]",
   "pandas-stubs >= 2, < 4",  # Only required for example
 ]
 dev-noxfile = [
-  "nox == 2026.10.20",
+  "nox == 2026.12.24",
   "frequenz-repo-config[lib] == 0.19.0",
 ]
 dev-pylint = [
-  "pylint == 4.1.4",
+  "pylint == 4.2.1",
   # For checking the noxfile, docs/ script, and tests
   "frequenz-client-reporting[dev-mkdocs,dev-noxfile,dev-pytest]",
   "pandas >= 2, < 3",  # Only required for example
